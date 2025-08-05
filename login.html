@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+    <link rel="stylesheet" href="../css/login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header>
+        <div>
+            <p class="haed"><a href="../html/login.html">Business Consultancy</a></p>
+        </div>
+        <div>
+            <ul class="menu">
+                <a href="#">Home</a>
+                <a href="#">About us</a>
+                <a href="../html/pricing.html">Service</a>
+                <a href="#">Contact</a>
+            </ul>
+        </div>
+    </header>
+    <section>
+        <div>
+            <form action="../php/login.php" method="post"></form>
+            <h1 class="welcome">Hi,<br>Welcome Back<p class="tag">Put the required info to login</p><br></h1>
+            
+            <div class="log">
+                <label for="email">Email</label><br>
+                <input type="email" id="email" name="email" required><br>
+                <label for="password">Password</label><br>
+                <input type="password" id="password" name="password" required>
+            </div>
+            <div class="ifot">
+                <div>
+                    <button></button>
+                    <p>Remember me</p>
+                </div>
+                <p class="forget">forget password?</p>
+            </div>
+            <button class="login-button" type="submit">log-in</button>
+            <div class="broad">
+                <p>or login with</p>
+                <button class="gnt"><i class="fa-brands fa-google" style="color: #000000;"></i>Google</button>
+                <button class="gn"><i class="fa-brands fa-apple" style="color: #000000;"></i>Apple</button><br><br>
+                <p>don't have an account. <a href="#">sign-in</a></p>
+            </div>
+        </div>
+        <div class="box"></div>
+    </section>
+</body>
+<footer>
+
+</footer>
+</html>

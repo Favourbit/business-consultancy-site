@@ -1,0 +1,140 @@
+
+.head_img{
+    border-radius: 15px;
+    border: solid 2px white;
+    margin-left: 45px;
+}
+.dashboard_welocome{
+    display: flex;
+    flex-direction: row;
+    background-color: #032B44;
+    justify-content: space-between;
+    border-radius: 15px;
+    align-items: center;
+}
+.profile-pic{
+    background-color: #032B44;
+    width: 80px;
+    height: 80px;
+    border-radius: 100px;
+    border: 1px black solid;
+    background-image: url(./image2/profile.png);
+    background-size: cover;
+}
+.welcome_speech{
+    margin-left: 33px;
+    margin-right: 72px;
+    margin-top: 35px;
+    margin-bottom: 35px;
+    color: white;
+    h1{
+        font-size: 32px;
+        p{
+            font-style: italic;
+            font-size: 20px;
+            opacity: 0.71;
+            margin-top: 0;
+        }
+    }
+    div{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        align-content: center;
+        .chat_bot{
+            background-color: white;
+            color: black;
+            font-size: 20px;
+            height: 48px;
+            width: 119px;
+            cursor: pointer;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .search{
+            margin-left: 32px;
+            border: 1px solid white;
+            background-color: none;
+            width: 364px;
+            height: 48px;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+    }
+}
+.profiles{
+    margin-top: 46px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.profile_outline{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 567px;
+    height: 244px;
+    border: 1px solid black;
+    border-radius: 15px;
+    margin-bottom: 60px;
+    margin-left: 20px;
+    margin-right: 20px;
+    background-color: rgba(0, 123, 224, 0.17);
+    .profile_pics{
+        text-align: center;
+        margin-left: 60px;
+    }
+    .description{
+        margin-left: 14px;
+        padding: 5px 5px 5px 5px;
+        background-color: white;
+        width: 354px;
+        height: 221px;
+        border: 1px black solid;
+        border-radius: 15px;
+        margin-right: 9px;
+        .rating{
+            border-radius: 15px;
+            border: 1px black solid;
+            height: 48px;
+            width: 324;
+        }
+        .review-connect{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            .review{
+                background-color: #032B44;
+                color: white;
+                font-size: 20px;
+                width: 147px;
+                height: 47px;
+                text-align: center;
+                border-radius: 100px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            .connect{
+                background-color: #032B44;
+                color: white;
+                font-size: 20px;
+                width: 147px;
+                height: 47px;
+                text-align: center;
+                border-radius: 100px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+        }
+    }
+}
